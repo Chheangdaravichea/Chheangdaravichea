@@ -27,7 +27,6 @@ Hi, I'm **Chheang Daravichea**, a third-year Computer Science student at **Hanoi
 - 📊 Interested in **Data Analytics, Data Science, Machine Learning, and AI**
 - 🐍 Working with **Python, SQL, PostgreSQL, Pandas, NumPy, and Scikit-learn**
 - 🔍 Experience with **Exploratory Data Analysis**, **data visualization**, and **introductory machine learning**
-- 🤖 Completed a **Telco Customer Churn Prediction** machine learning project (see below)
 - 🌱 Currently developing my practical skills through hands-on projects
 - 🎯 **Career direction:** Data Analyst · Data Scientist · Data Engineer · eventually ML/AI Engineer
 
