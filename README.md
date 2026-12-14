@@ -8,7 +8,7 @@
 
 <!-- ========== 1. HEADER BANNER (Capsule Render) ========== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,100:1F6FEB&height=220&section=header&text=Chheang%20Daravichea&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Data%20Analytics%20%7C%20Data%20Science%20%7C%20Machine%20Learning&descSize=18&descAlignY=58" alt="Chheang Daravichea - Data Analytics, Data Science, Machine Learning" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,100:1F6FEB&height=220&section=header&text=Chheang%20Daravichea&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=&descSize=18&descAlignY=58" alt="Chheang Daravichea - Data Analytics, Data Science, Machine Learning" width="100%" />
 </div>
 
 
