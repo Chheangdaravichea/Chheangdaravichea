@@ -82,39 +82,99 @@ Hi, I'm **Chheang Daravichea**, a third-year Computer Science student at **Hanoi
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 
-<!-- ========== 6. GITHUB STATISTICS ========== -->
-<!-- If a card shows an error, the public stats server is rate-limited. Swap the host
-     "github-readme-stats.shion.dev" for "github-readme-stats.vercel.app" or retry later. -->
+<!-- =========================================================
+     6. FEATURED PROJECTS
+========================================================== -->
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<p align="center">
+  <sub>Selected projects showcasing my journey in data analytics, machine learning, and programming.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Chheangdaravichea/Urban-Traffic-Intelligence">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=0&amp;r=Urban-Traffic-Intelligence&amp;mode=dark">
+      <img src="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=0&amp;r=Urban-Traffic-Intelligence&amp;mode=light" alt="Urban Traffic Intelligence" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/Chheangdaravichea/Handwritten-Digit-Recognition">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=1&amp;r=Handwritten-Digit-Recognition&amp;mode=dark">
+      <img src="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=1&amp;r=Handwritten-Digit-Recognition&amp;mode=light" alt="Handwritten Digit Recognition" width="49%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Chheangdaravichea/Telco-Customer-Churn-Prediction">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=2&amp;r=Telco-Customer-Churn-Prediction&amp;mode=dark">
+      <img src="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=2&amp;r=Telco-Customer-Churn-Prediction&amp;mode=light" alt="Telco Customer Churn Prediction" width="49%">
+    </picture>
+  </a>
+</p>
+
+<!-- =========================================================
+     7. GITHUB STATISTICS
+========================================================== -->
+
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.shion.dev/api?username=Chheangdaravichea&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="Chheangdaravichea GitHub stats" />
-  <img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Chheangdaravichea&layout=compact&theme=tokyonight&hide_border=true" alt="Chheangdaravichea top languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Chheangdaravichea&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=false&amp;count_private=false" alt="GitHub Statistics">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chheangdaravichea&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most Used Languages">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Chheangdaravichea&theme=tokyonight&hide_border=true" alt="Chheangdaravichea GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=Chheangdaravichea&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Contribution Streak">
 </p>
 
+<!-- =========================================================
+     8. CONTRIBUTION ACTIVITY
+========================================================== -->
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=chheangdaravichea&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark">
+    <img src="https://www.gitskins.com/api/section/skin-head?username=chheangdaravichea&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%">
+  </picture>
+</p>
 
+<p align="center">
+  <a href="https://github.com/chheangdaravichea">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=chheangdaravichea&amp;skin=blueprint-cad&amp;mode=dark">
+      <img src="https://www.gitskins.com/api/section/skin-activity?username=chheangdaravichea&amp;skin=blueprint-cad&amp;mode=light" alt="GitHub Contribution Activity Animation" width="100%">
+    </picture>
+  </a>
+</p>
 
+<!-- =========================================================
+     9. CONNECT WITH ME
+========================================================== -->
 
-<!-- ========== 8. CONNECT WITH ME ========== -->
 <h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
-  Open to internship and entry-level opportunities in data analytics, data science, and related fields.
+  I'm open to internship opportunities, collaborations, and learning from the developer community.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Chheangdaravichea"><img src="https://img.shields.io/badge/GitHub-Chheangdaravichea-1F6FEB?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/Chheangdaravichea">
+    <img src="https://img.shields.io/badge/GitHub-Chheangdaravichea-1F6FEB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+  </a>
 </p>
 
+<!-- =========================================================
+     10. FOOTER
+========================================================== -->
 
-<!-- ========== 9. ANIMATED FOOTER (Capsule Render) ========== -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1B2A,100:1F6FEB&height=120&section=footer" alt="Footer wave" width="100%" />
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1B2A,100:1F6FEB&amp;height=120&amp;section=footer" alt="Animated Blue Footer" width="100%">
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <sub>Designed with a Blueprint CAD aesthetic · Built with curiosity and continuous learning.</sub>
+</p>
