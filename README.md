@@ -21,14 +21,14 @@
 <!-- ========== 3. ABOUT ME ========== -->
 <h2 align="center">👋 About Me</h2>
 
-Hi, I'm **Chheang Daravichea**, a third-year Computer Science student at **Hanoi University of Science and Technology (HUST), Vietnam**. I'm building my foundation in data analytics and machine learning through hands-on projects.
+Hi, I'm Chheang Daravichea, a third-year Computer Science student at HUST, Vietnam.
 
-- 🎓 Pursuing a Bachelor's degree in Computer Science at HUST
-- 📊 Interested in **Data Analytics, Data Science, Machine Learning, and AI**
-- 🐍 Working with **Python, SQL, PostgreSQL, Pandas, NumPy, and Scikit-learn**
-- 🔍 Experience with **Exploratory Data Analysis**, **data visualization**, and **introductory machine learning**
-- 🌱 Currently developing my practical skills through hands-on projects
-- 🎯 **Career direction:** Data Analyst · Data Scientist · Data Engineer · eventually ML/AI Engineer
+📊 Interested in Data Analytics, Data Science & AI/ML
+
+
+🌱 Learning through hands-on projects
+
+🎯 Aspiring Data Professional, with a long-term goal in ML/AI Engineering.
 
 
 <!-- ========== 4. TECH STACK ========== -->
