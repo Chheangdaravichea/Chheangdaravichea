@@ -86,6 +86,7 @@ Hi, I'm **Chheang Daravichea**, a third-year Computer Science student at **Hanoi
      6. FEATURED PROJECTS
 ========================================================== -->
 
+
 <h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
@@ -93,28 +94,20 @@ Hi, I'm **Chheang Daravichea**, a third-year Computer Science student at **Hanoi
 </p>
 
 <p align="center">
-  <a href="https://github.com/Chheangdaravichea/Urban-Traffic-Intelligence">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=0&amp;r=Urban-Traffic-Intelligence&amp;mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=0&amp;r=Urban-Traffic-Intelligence&amp;mode=light" alt="Urban Traffic Intelligence" width="49%">
-    </picture>
-  </a>
   <a href="https://github.com/Chheangdaravichea/Handwritten-Digit-Recognition">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=1&amp;r=Handwritten-Digit-Recognition&amp;mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=1&amp;r=Handwritten-Digit-Recognition&amp;mode=light" alt="Handwritten Digit Recognition" width="49%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=0&amp;r=Handwritten-Digit-Recognition&amp;mode=dark">
+      <img src="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=0&amp;r=Handwritten-Digit-Recognition&amp;mode=light" alt="Handwritten Digit Recognition" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/Chheangdaravichea/Telco-Customer-Churn-Prediction">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=1&amp;r=Telco-Customer-Churn-Prediction&amp;mode=dark">
+      <img src="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=1&amp;r=Telco-Customer-Churn-Prediction&amp;mode=light" alt="Telco Customer Churn Prediction" width="49%">
     </picture>
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Chheangdaravichea/Telco-Customer-Churn-Prediction">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=2&amp;r=Telco-Customer-Churn-Prediction&amp;mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-card?username=chheangdaravichea&amp;skin=blueprint-cad&amp;i=2&amp;r=Telco-Customer-Churn-Prediction&amp;mode=light" alt="Telco Customer Churn Prediction" width="49%">
-    </picture>
-  </a>
-</p>
 
 <!-- =========================================================
      7. GITHUB STATISTICS
