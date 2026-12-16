@@ -148,15 +148,16 @@ Hi, I'm Chheang Daravichea, a third-year Computer Science student at HUST, Vietn
      9. CONNECT WITH ME
 ========================================================== -->
 
-<h2 align="center">🤝 Connect With Me</h2>
-
 <p align="center">
   I'm open to internship opportunities, collaborations, and learning from the developer community.
 </p>
 
 <p align="center">
   <a href="https://github.com/Chheangdaravichea">
-    <img src="https://img.shields.io/badge/GitHub-Chheangdaravichea-1F6FEB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-Chheangdaravichea-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/chheang-daravichea-1749b9388/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
 
